@@ -33,7 +33,7 @@ Schedule Trigger → Find due → Due? → Send reminder → Mark sent
 
 | Table | Holds |
 |---|---|
-| `businesses` | Salon or clinic, WhatsApp Phone Number ID |
+| `businesses` | Salon, WhatsApp Phone Number ID |
 | `services` | Name, price, duration |
 | `customers` | Phone and name, per business |
 | `appointments` | Start time, status, `reminder_sent_at` |
