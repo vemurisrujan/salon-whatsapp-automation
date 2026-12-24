@@ -1,6 +1,6 @@
-# Salon & Clinic WhatsApp Assistant
+# Salon WhatsApp Assistant
 
-A WhatsApp bot for small salons and clinics. It answers questions, books, cancels and reschedules appointments, alerts the owner and sends reminders.
+A WhatsApp bot for small salons. It answers questions, books, cancels and reschedules appointments, alerts the owner and sends reminders.
 
 ## Stack
 
@@ -33,7 +33,7 @@ Schedule Trigger → Find due → Due? → Send reminder → Mark sent
 
 | Table | Holds |
 |---|---|
-| `businesses` | Salon or clinic, WhatsApp Phone Number ID |
+| `businesses` | Salon, WhatsApp Phone Number ID |
 | `services` | Name, price, duration |
 | `customers` | Phone and name, per business |
 | `appointments` | Start time, status, `reminder_sent_at` |
