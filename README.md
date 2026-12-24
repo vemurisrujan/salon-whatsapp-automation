@@ -1,6 +1,6 @@
-# Salon & Clinic WhatsApp Assistant
+# Salon WhatsApp Assistant
 
-A WhatsApp bot for small salons and clinics. It answers questions, books, cancels and reschedules appointments, alerts the owner and sends reminders.
+A WhatsApp bot for small salons. It answers questions, books, cancels and reschedules appointments, alerts the owner and sends reminders.
 
 ## Stack
 
